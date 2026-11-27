@@ -20,7 +20,6 @@
             android:textSize="24sp"
             android:textStyle="bold" />
 
-        <!-- 1. Gambar Pelajar -->
         <ImageView
             android:id="@+id/imgStudent"
             android:layout_width="120dp"
@@ -29,9 +28,6 @@
             android:scaleType="centerCrop"
             android:layout_marginBottom="16dp" />
 
-        <!-- 2, 3, 4. Maklumat Pelajar & Kursus -->
-
-        <!-- 6. Clickable GitHub URL -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -53,13 +49,12 @@
             android:autoLink="web"
             android:fontFamily="sans-serif"
             android:linksClickable="true"
-            android:text="https://github.com/username/CountYourElectricity"
+            android:text="https://github.com/aina-fatihah/CountYourElectricity"
             android:textAlignment="textStart"
             android:textColor="#0D47A1"
             android:textSize="15sp"
             android:textStyle="bold" />
 
-        <!-- 7. Panduan Penggunaan Aplikasi -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -78,7 +73,6 @@
             android:textSize="14sp"
             android:fontFamily="@font/adlam_display" />
 
-        <!-- 5. Copyright Statement -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
