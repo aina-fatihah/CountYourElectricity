@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Lapisan 1: Kotak Merah Jambu -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFE7F0" />
+            <corners android:radius="8dp" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#CCCCCC" />
+        </shape>
+    </item>
+
+    <!-- Lapisan 2: Ikon Anak Panah di Hujung Kanan -->
+    <item
+        android:drawable="@drawable/baseline_arrow_drop_down_circle_24"
+        android:gravity="end|center_vertical"
+        android:right="12dp" />
+
+</layer-list>

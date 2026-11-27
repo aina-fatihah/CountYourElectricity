@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/adlam_display"
+            android:text="About Application"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 1. Gambar Pelajar -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/aina"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 2, 3, 4. Maklumat Pelajar & Kursus -->
+
+        <!-- 6. Clickable GitHub URL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/adlam_display"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="Full Name: Aina Fatihah Binti Mohd Zulkiflli
+            \nStudent ID: 2025121283
+            \nCourse: ICT602 - Mobile Technology and Development"
+            android:textAlignment="textStart"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvGithubLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:autoLink="web"
+            android:fontFamily="sans-serif"
+            android:linksClickable="true"
+            android:text="https://github.com/username/CountYourElectricity"
+            android:textAlignment="textStart"
+            android:textColor="#0D47A1"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- 7. Panduan Penggunaan Aplikasi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:fontFamily="@font/adlam_display"
+            android:text="How to Use This App:"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:lineSpacingExtra="4dp"
+            android:text="1. Tap the '+' button on the main record screen to open the Electricity Bill Calculator.\n\n2. Select the billing Month (Jan - Dec) from the dropdown menu.\n\n3. Enter the number of electricity units used in kWh (between 1 and 1000 kWh).\n\n4. Enter the rebate percentage (between 0% and 5%).\n\n5. Tap 'Calculate' to view the Total Charges and Final Cost after rebate on the same screen. The record will be saved automatically.\n\n6. Return to the main list to see all saved months and their Final Costs.\n\n7. Tap any month in the list to View full details, Update the calculation, or Delete the record."
+            android:textSize="14sp"
+            android:fontFamily="@font/adlam_display" />
+
+        <!-- 5. Copyright Statement -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:fontFamily="monospace"
+            android:text="© 2026 Aina Fatihah Mohd Zulkifli. All Rights Reserved."
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FA6B9F"
+            android:fontFamily="@font/adlam_display"
+            android:text="BACK"
+            android:textSize="20sp" />
+
+
+    </LinearLayout>
+</ScrollView>

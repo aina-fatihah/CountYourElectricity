@@ -1,0 +1,28 @@
+<resources>
+        <string name="app_name">Count Your Electricity</string>
+        <string name="lorem_ipsum">Placeholder</string>
+
+        <!-- Months List -->
+        <string-array name="month_array">
+            <item>Month</item>
+            <item>January</item>
+            <item>February</item>
+            <item>March</item>
+            <item>April</item>
+            <item>May</item>
+            <item>June</item>
+            <item>July</item>
+            <item>August</item>
+            <item>September</item>
+            <item>October</item>
+            <item>November</item>
+            <item>December</item>
+        </string-array>
+        <!-- Strings used for fragments for navigation -->
+        <string name="first_fragment_label">First Fragment</string>
+        <string name="second_fragment_label">Second Fragment</string>
+        <string name="next">Next</string>
+        <string name="previous">Previous</string>
+    </resources>
+
+
